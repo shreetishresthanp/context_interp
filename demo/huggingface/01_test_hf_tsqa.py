@@ -30,9 +30,11 @@ def main():
     print(f"\n📥 Loading model from {REPO_ID}...")
     model = OpenTSLM.load_pretrained(REPO_ID, device="cuda" if torch.cuda.is_available() else "cpu")
     
-    # Create dataset
+    # Create datasets
     print("\n📊 Loading TSQA test dataset...")
     test_dataset = TSQADataset("test", EOS_TOKEN=model.get_eos_token())
+    print("+++++++++++++Test Dataset Sample:")
+    print(test_dataset[0])
     
     # Create data loader
     test_loader = DataLoader(
@@ -63,7 +65,7 @@ def main():
             print("-" * 60)
         
         # Limit to first 5 samples for demo
-        if i >= 4:
+        if i >= 200:
             print("\n✅ Demo complete! (Showing first 5 samples)")
             break
 

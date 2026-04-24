@@ -47,7 +47,7 @@ class OpenTSLMSP(TimeSeriesLLM):
             device_map={"": device},
             attn_implementation="eager",
         )
-        self.llm.resize_token_embeddings(len(self.tokenizer))
+        self.llm.resize_token_embeddings(len(self.tokenizer)) # to mke sure the pretrained model and tokenizer are in sync with the number of tokens, especially after adding a pad token if it didn't exist before
 
         # 3) encoder + projector (now internal)
         self.encoder = TransformerCNNEncoder().to(device)
@@ -219,6 +219,7 @@ class OpenTSLMSP(TimeSeriesLLM):
         """
         device = self.device
         H = self.llm.config.hidden_size
+        print(batch)
 
         # 1) Gather all texts
         all_texts: List[str] = []
@@ -319,6 +320,9 @@ class OpenTSLMSP(TimeSeriesLLM):
         self, batch: List[Dict[str, any]], max_new_tokens: int = 50, **generate_kwargs
     ) -> List[str]:
         inputs_embeds, attention_mask = self.pad_and_apply_batch(batch)
+        print("*********************")
+        print(inputs_embeds,"\n", attention_mask)
+        print("*********************")
         gen_ids = self.llm.generate(
             inputs_embeds=inputs_embeds,
             attention_mask=attention_mask,

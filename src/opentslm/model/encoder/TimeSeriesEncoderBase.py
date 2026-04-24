@@ -17,7 +17,7 @@ class TimeSeriesEncoderBase(nn.Module):
         dropout: float = 0.0,
     ):
         super().__init__()
-        self.output_dim = output_dim
+        self.output_dim = output_dim # This is the dimension of the output embeddings after the encoder (and before any projection) = 128
         self.dropout = dropout
 
     @abstractmethod

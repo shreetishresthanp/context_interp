@@ -1,0 +1,61 @@
+week_id,ground_truth_stress,model_output,week_start
+0,2.0,,2017-09-07
+1,2.0,,2017-09-14
+2,3.0," What are these patterns stress 1=extreme stress. What are these stress level 5=minimal stress. And what is these stress level
+6. Your assessment of the student's stress level (scale 1-5, 5=extreme stress. What are these stress level 1=minimal stress. And what is these stress level
+
+I'm the student's stress level (scale 1-5, 5=extreme stress. What are these stress level 1=minimal stress. And what is these stress level
+
+ 1. What is these stress level 1=minimal stress. What are these stress level 5=extreme stress. What are these stress level 1=minimal stress. And what is these stress level
+
+## What are these stress level 1=minimal stress. What are these stress level 5=extreme stress. And what is these stress level
+
+## What are these stress level 1=minimal stress. What are these stress level 5=extreme stress. And what is these stress level
+
+## What are these stress level 1=minimal stress. What are these stress level 5=extreme stress. And what is these stress level
+
+## What are these stress level 1=minimal stress. What are these stress level 5=extreme stress. And what is these stress level
+
+## What are these stress level 1=minimal stress. What are these stress level 5=ext",2017-09-21
+3,3.0," 2. A description of the student's week
+3. Notable stress level (scale 1-minimal stress, 5=extreme stress
+
+1. A brief description of this student's week
+2. Notable stress level (scale 1-minimal stress, 5=extreme stress
+3. A brief description of this student's week
+4. Notable stress level (scale 1-minimal stress, 5=extreme stress
+
+The student's week
+
+ 1. A brief description of this week
+ 2. Notable stress level (scale 1-minimal stress, 5=extreme stress
+ 3. A brief description of this student's week
+ 4. Notable stress level (scale 1-minimal stress, 5=extreme stress
+The student's week
+
+ 1. A brief description of this week
+ 2. Notable stress level (scale 1-minimal stress, 5=extreme stress
+ 3. A brief description of this student's week
+ 4. Notable stress level (scale 1-minimal stress, 5=extreme stress
+
+ 1. A brief description of this week
+ 2. Notable stress level (scale 1-minimal stress, 5=extreme stress
+ 3. A brief description of this student's week
+ 4. Notable stress level (scale 1-minimal stress, 5=",2017-09-28
+4,4.0," 6. What's 7. A short description of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+The data set is a description of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+1. The first day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+2. The second day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+3. The third day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+4. The fourth day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+5. The fifth day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+6. The sixth day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=extreme stress
+
+7. The seventh day of the student's behavioral patterns (scale 1-minimal stress, 5=extreme stress, 7=",2017-10-05
